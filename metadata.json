@@ -1,0 +1,6 @@
+{
+  "name": "NEON COAST",
+  "description": "A sunny, neon-soaked Florida-style 3D open-world crime-adventure game with procedural city districts, 4 vehicle classes, 6 missions, traffic, heat system, shops, and procedural Web Audio radio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
